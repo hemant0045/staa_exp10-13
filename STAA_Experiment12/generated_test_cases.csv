@@ -1,0 +1,13 @@
+Test Case ID,Current State,Event,Expected State,Test Steps,Status
+TC01,Start,Login,Login,Login,PASS
+TC02,Login,Search Train,Train Search,Login -> Train Search,PASS
+TC03,Train Search,Select Train,Train Selected,Login -> Train Search -> Train Selected,PASS
+TC04,Train Selected,Enter Passenger Details,Passenger Details,Login -> Train Search -> Train Selected -> Passenger Details,PASS
+TC05,Passenger Details,Proceed to Payment,Payment Pending,Login -> Train Search -> Train Selected -> Passenger Details -> Payment Pending,PASS
+TC06,Payment Pending,Payment Success,Payment Successful,Login -> Train Search -> Train Selected -> Passenger Details -> Payment Pending -> Payment Successful,PASS
+TC07,Payment Successful,Confirm Ticket,Ticket Confirmed,Login -> Train Search -> Train Selected -> Passenger Details -> Payment Pending -> Payment Successful -> Ticket Confirmed,PASS
+TC08,Payment Pending,Payment Failure,Payment Failed,Login -> Train Search -> Train Selected -> Passenger Details -> Payment Pending -> Payment Failed,PASS
+TC09,Payment Failed,Retry Payment,Payment Pending,Login -> Train Search -> Train Selected -> Passenger Details -> Payment Pending -> Payment Failed -> Payment Pending,PASS
+TC10,Ticket Confirmed,Cancel Ticket,Booking Cancelled,Login -> Train Search -> Train Selected -> Passenger Details -> Payment Pending -> Payment Successful -> Ticket Confirmed -> Booking Cancelled,PASS
+TC11,Booking Cancelled,Initiate Refund,Refund Processing,Login -> Train Search -> Train Selected -> Passenger Details -> Payment Pending -> Payment Successful -> Ticket Confirmed -> Booking Cancelled -> Refund Processing,PASS
+TC12,Refund Processing,Refund Success,Refund Completed,Login -> Train Search -> Train Selected -> Passenger Details -> Payment Pending -> Payment Successful -> Ticket Confirmed -> Booking Cancelled -> Refund Processing -> Refund Completed,PASS

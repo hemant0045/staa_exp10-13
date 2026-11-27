@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites name="pytest tests">
+<testsuite name="pytest" errors="0" failures="0" skipped="0" tests="4" time="21.534" 
+timestamp="2026-11-27T13:46:35.952425+05:30" hostname="LAPTOP-IAA1F8UN">
+<testcase classname="test_shopping" name="test_valid_login" time="4.942" />
+<testcase classname="test_shopping" name="test_invalid_login" time="5.209" />
+<testcase classname="test_shopping" name="test_add_product_to_cart" time="5.615" />
+<testcase classname="test_shopping" name="test_remove_product_from_cart" time="5.474" />
+</testsuite></testsuites>
